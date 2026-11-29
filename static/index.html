@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>TData Viewer</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <h1>TData Viewer</h1>
+            <p class="subtitle" id="subtitle">Загрузка...</p>
+        </header>
+        <main class="content" id="content">
+            <div class="loader"><div class="spinner"></div><p>Загрузка данных...</p></div>
+        </main>
+        <footer class="footer" id="footer" style="display:none">
+            <button class="btn btn-danger" id="btn-delete">🗑 Удалить сессию</button>
+        </footer>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/mtcute/web/index.js"></script>
+    <script src="/static/app.js"></script>
+</body>
+</html>
