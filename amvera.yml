@@ -1,5 +1,7 @@
 meta:
   environment: docker
+  toolchain:
+    type: docker
 build:
   context: .
   dockerfile: Dockerfile
