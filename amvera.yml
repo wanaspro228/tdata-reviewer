@@ -1,9 +1,9 @@
 meta:
   environment: docker
   toolchain:
-    type: docker
+    name: docker
+    version: latest
 build:
-  context: .
   dockerfile: Dockerfile
 run:
   persistenceMount: /data
