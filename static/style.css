@@ -1,0 +1,57 @@
+* { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+:root {
+    --bg: var(--tg-theme-bg-color, #ffffff);
+    --bg-secondary: var(--tg-theme-secondary-bg-color, #f0f0f0);
+    --text: var(--tg-theme-text-color, #000000);
+    --hint: var(--tg-theme-hint-color, #8e8e93);
+    --accent: var(--tg-theme-button-color, #2481cc);
+    --accent-text: var(--tg-theme-button-text-color, #ffffff);
+    --danger: #ff3b30;
+    --success: #34c759;
+    --divider: rgba(0,0,0,0.08);
+}
+body { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif; background: var(--bg-secondary); color: var(--text); min-height: 100vh; font-size: 16px; }
+.app { display: flex; flex-direction: column; min-height: 100vh; }
+.header { background: var(--bg); padding: 16px; border-bottom: 0.5px solid var(--divider); position: sticky; top: 0; z-index: 10; }
+.header h1 { font-size: 17px; font-weight: 600; text-align: center; }
+.subtitle { font-size: 13px; color: var(--hint); text-align: center; margin-top: 2px; }
+.content { flex: 1; padding: 16px; }
+.loader { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 80px 20px; color: var(--hint); }
+.spinner { width: 36px; height: 36px; border: 3px solid var(--divider); border-top-color: var(--accent); border-radius: 50%; animation: spin 0.8s linear infinite; margin-bottom: 16px; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.account-list { display: flex; flex-direction: column; gap: 8px; }
+.account-card { background: var(--bg); border-radius: 12px; padding: 12px 16px; display: flex; align-items: center; gap: 12px; cursor: pointer; transition: transform 0.15s, background 0.15s; }
+.account-card:active { transform: scale(0.98); background: var(--bg-secondary); }
+.avatar { width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #ff8a65, #ff5722); color: white; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 18px; flex-shrink: 0; }
+.avatar.c1 { background: linear-gradient(135deg, #4fc3f7, #0288d1); }
+.avatar.c2 { background: linear-gradient(135deg, #81c784, #388e3c); }
+.avatar.c3 { background: linear-gradient(135deg, #ba68c8, #7b1fa2); }
+.avatar.c4 { background: linear-gradient(135deg, #ffb74d, #f57c00); }
+.info { flex: 1; min-width: 0; }
+.phone { font-size: 16px; font-weight: 500; margin-bottom: 2px; }
+.phone.loading { color: var(--hint); font-style: italic; }
+.meta { font-size: 13px; color: var(--hint); }
+.arrow { color: var(--hint); font-size: 22px; font-weight: 300; }
+.status-bar { background: var(--bg); border-radius: 12px; padding: 16px; margin-bottom: 16px; text-align: center; }
+.status-bar.success { border-left: 4px solid var(--success); }
+.status-bar.error { border-left: 4px solid var(--danger); }
+.status-title { font-weight: 600; margin-bottom: 4px; }
+.status-text { font-size: 14px; color: var(--hint); }
+.chats-section { margin-top: 16px; }
+.section-title { font-size: 13px; text-transform: uppercase; color: var(--hint); font-weight: 600; padding: 8px 16px; letter-spacing: 0.5px; }
+.chat-list { background: var(--bg); border-radius: 12px; overflow: hidden; }
+.chat-item { padding: 12px 16px; display: flex; gap: 12px; border-bottom: 0.5px solid var(--divider); }
+.chat-item:last-child { border-bottom: none; }
+.chat-info { flex: 1; min-width: 0; }
+.chat-name { font-weight: 500; font-size: 16px; margin-bottom: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.chat-preview { font-size: 14px; color: var(--hint); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.footer { padding: 16px; background: var(--bg); border-top: 0.5px solid var(--divider); }
+.btn { width: 100%; padding: 14px; border: none; border-radius: 12px; font-size: 16px; font-weight: 500; cursor: pointer; transition: opacity 0.15s; }
+.btn:active { opacity: 0.7; }
+.btn-danger { background: var(--danger); color: white; }
+.error-box { background: var(--bg); border-radius: 12px; padding: 20px; text-align: center; }
+.error-box .icon { font-size: 48px; margin-bottom: 12px; }
+.error-box .title { font-weight: 600; margin-bottom: 8px; }
+.error-box .text { color: var(--hint); font-size: 14px; }
+.disclaimer { background: var(--bg); border-radius: 12px; padding: 16px; margin-bottom: 16px; font-size: 13px; color: var(--hint); line-height: 1.5; }
+.disclaimer strong { color: var(--text); }
