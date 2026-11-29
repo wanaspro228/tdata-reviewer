@@ -1,0 +1,8 @@
+meta:
+  environment: docker
+build:
+  context: .
+  dockerfile: Dockerfile
+run:
+  persistenceMount: /data
+  containerPort: 8000
